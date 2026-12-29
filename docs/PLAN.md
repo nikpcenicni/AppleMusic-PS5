@@ -1,6 +1,7 @@
 # Apple Music client for jailbroken PS5: project plan
 
-Status: proposal, 2026-12-29. Nothing here has been run on a console yet.
+Status: accepted, 2026-12-29; phase 0 has started ([runbook and results](research/phase-0.md)). Nothing here
+has been run on a console yet.
 Reference: [Spot5](https://github.com/abhi245y/spot5) at `20f58d3` (GPL-3.0-or-later).
 
 ## 1. Summary
@@ -316,16 +317,16 @@ tools/  tooling/  build, deploy, SDK pins
 docs/research/    phase 0 notes
 ```
 
-## 12. Decisions needed
+## 12. Decisions (2026-12-29)
 
-1. **Test console:** is there a 14.42 PS5 available, and is it signed out of PSN?
-2. **Developer token:** is there an Apple Developer Program membership? Needed from phase 3.
-3. **Fallback:** if option A fails, is a phone-driven AirPlay receiver still worth building?
-4. **Licence:** is GPL-3.0-or-later fine? Required if we reuse Spot5 code.
+1. **Test console:** a 14.42 PS5, signed out of PSN, is available.
+2. **Developer token:** an Apple Developer Program membership is available. Needed from phase 3; the
+   private key stays off the console and out of this repo.
+3. **Fallback:** if option A fails at G0, build option B, the phone-driven AirPlay receiver.
+4. **Licence:** GPL-3.0-or-later.
 
-## 13. First steps
+## 13. Next steps
 
-1. On the console, run tests 0.1 to 0.4. They need existing software plus one tiny payload, and settle
-   the largest risks.
-2. In this repo, add the GPL licence, the SDK pins and the read-only probe for 0.5.
-3. Record results in `docs/research/phase-0.md` and decide G0.
+1. Done: licence, SDK pin, hello payload (0.1) and read-only player probe (0.5).
+2. On the console: run 0.1 to 0.5 in order, following the [runbook](research/phase-0.md).
+3. Write tests 0.6 and 0.7 from the probe's log, then decide G0. No UI work before that.
